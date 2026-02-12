@@ -1,6 +1,6 @@
 ﻿namespace Calculator_library_Components_
 {
-    partial class Form1
+    partial class Inicio
     {
         /// <summary>
         /// Variable del diseñador necesaria.
